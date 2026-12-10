@@ -4,7 +4,6 @@ import Section from '../components/Section';
 import SocialLinks from '../components/SocialLinks';
 import { profile } from '../data/profile';
 
-// Mettez votre identifiant Formspree dans un fichier .env : VITE_FORMSPREE_ID=xxxxxxx
 const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID;
 const field =
   'w-full rounded-lg border border-line bg-night px-4 py-3 text-fg placeholder:text-mist/60 focus:border-electric';
@@ -59,7 +58,7 @@ export default function Contact() {
       id="contact"
       badge="Contact"
       title="Travaillons ensemble"
-      subtitle="Une offre de stage, une question sur un projet ? Écrivez-moi, je réponds rapidement."
+      subtitle="Une offre de stage, une question sur un projet ? Écrivez-moi."
     >
       <div className="grid gap-12 md:grid-cols-[1fr_1.4fr]">
         <div className="space-y-5">

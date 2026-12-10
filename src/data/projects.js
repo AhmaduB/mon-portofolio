@@ -21,7 +21,7 @@ export const projects = [
     description:
       'Portfolio développé avec React et JavaScript pour présenter mon parcours, mes compétences et mes réalisations.',
     tech: ['React', 'JavaScript', 'Tailwind CSS'],
-    image: '/projects/portfolio.png',
-    repo: 'https://github.com/AhmaduB',
+    image: '/projects/portfolio.jpeg',
+    repo: 'https://github.com/AhmaduB/mon-portofolio',
   },
 ];
