@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Palettes (canaux RVB) : mode clair par défaut, mode sombre avec la classe .dark */
+:root {
+  --night: 246 248 252; --panel: 255 255 255; --line: 226 231 240; --fg: 11 16 32;
+  --mist: 75 85 104; --electric: 29 95 224; --violet: 102 85 224;
+  color-scheme: light;
+}
+.dark {
+  --night: 6 10 23; --panel: 13 20 40; --line: 28 38 69; --fg: 255 255 255;
+  --mist: 163 173 194; --electric: 47 123 255; --violet: 124 108 242;
+  color-scheme: dark;
+}
+/* Transition douce, uniquement pendant un changement de thème */
+.theme-transition, .theme-transition *, .theme-transition *::before, .theme-transition *::after {
+  transition: background-color .3s ease, border-color .3s ease, color .3s ease, fill .3s ease !important;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-night text-fg font-sans antialiased; }
+:focus-visible { @apply outline-none ring-2 ring-electric ring-offset-2 ring-offset-night; }
+
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition; }
+  .btn-primary { @apply btn bg-electric text-white hover:bg-blue-500 shadow-[0_8px_24px_-8px_rgba(47,123,255,.7)]; }
+  .btn-ghost { @apply btn border border-line text-fg hover:border-electric hover:text-electric; }
+  .card { @apply rounded-xl border border-line bg-panel shadow-[0_1px_2px_rgba(16,24,40,.04),0_12px_32px_-16px_rgba(16,24,40,.14)] dark:shadow-none; }
+  .badge { @apply rounded-md border border-line bg-night px-2.5 py-1 text-xs text-mist; }
+}
+
+/* Apparition au défilement */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .theme-transition, .theme-transition * { transition: none !important; }
+}

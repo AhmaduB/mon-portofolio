@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amadou Lamarana Bah – Étudiant en Génie logiciel</title>
+  <meta name="description" content="Portfolio d’Amadou Lamarana Bah, étudiant en L2 Génie logiciel à l’ISI (Dakar), à la recherche d’un stage en développement logiciel." />
+  <meta property="og:title" content="Amadou Lamarana Bah – Portfolio" />
+  <meta property="og:description" content="Étudiant en Génie logiciel à Dakar, disponible pour un stage en développement logiciel." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#060a17" />
+  <!-- Applique le thème avant le premier affichage pour éviter tout flash -->
+  <script>
+    (function () {
+      var root = document.documentElement, theme;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      root.classList.toggle('dark', theme === 'dark');
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#060a17' : '#f6f8fc';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+</html>
