@@ -29,10 +29,10 @@ export default function Hero() {
               <Mail size={16} />
               Me contacter
             </a>
-            <a href={profile.cv} download className="btn-ghost">
+            {/* <a href={profile.cv} download className="btn-ghost">
               <Download size={16} />
               Télécharger mon CV
-            </a>
+            </a> */}
           </div>
         </div>
         <div className="mx-auto w-60 sm:w-72">
