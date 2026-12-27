@@ -7,7 +7,7 @@ export const projects = [
       'Chatbot Discord développé en Python avec l’API Gemini. Il accompagne les utilisateurs dans leurs questions liées à la programmation.',
     tech: ['Python', 'Discord.py', 'Gemini API'],
     image: '/projects/lam-ai.png',
-    repo: 'https://github.com/AhmaduB',
+    repo: 'https://github.com/AhmaduB/Chatbot',
   },
   {
     name: 'Application de gestion des tâches',
