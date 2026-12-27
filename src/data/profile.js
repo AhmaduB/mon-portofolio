@@ -17,7 +17,7 @@ export const profile = {
   github: 'https://github.com/AhmaduB',
   linkedin: 'https://www.linkedin.com/in/amadou-lamarana-bah-10b6333b9/',
   photo: '/projects/profile.jpeg', 
-  cv: '/projects/mon-cv.pdf', 
+  cv: '/projects/mon-cv1.pdf', 
 };
 export const navLinks = [
   { label: 'Accueil', href: '#accueil' },
